@@ -1,3 +1,13 @@
+:root {
+  --accent: #f59e0b;
+  --accent-bg: rgba(245, 158, 11, 0.12);
+  --accent-border: rgba(245, 158, 11, 0.45);
+  --border: rgba(255, 255, 255, 0.16);
+  --text-h: #ffffff;
+  --social-bg: rgba(255, 255, 255, 0.06);
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
